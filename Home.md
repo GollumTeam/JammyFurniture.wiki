@@ -1,3 +1,3 @@
 [FR](Accueil) - [EN](Home)
 
-Welcome to the JammyFurniture wiki!
+# Welcome to the JammyFurniture wiki!
